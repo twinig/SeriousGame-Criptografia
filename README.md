@@ -1,4 +1,4 @@
-# WinNull: A Rede Escondida 🕵️‍♂️💻
+# O Rastro de Cícero
 
 Este é um **Serious Game** desenvolvido para a disciplina de Resolução Discreta de Problemas (Curso de Ciência da Computação - CESUPA). 
 
