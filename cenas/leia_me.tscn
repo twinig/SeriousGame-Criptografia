@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://c46w8fy3vgqrb"]
+
+[ext_resource type="Script" uid="uid://bs08mfnuhgebg" path="res://scripts/leiame.gd" id="1_8ob2m"]
+
+[node name="LeiaMe" type="TextEdit" unique_id=783691426]
+custom_minimum_size = Vector2(380, 200)
+offset_right = 8.0
+offset_bottom = 8.0
+script = ExtResource("1_8ob2m")

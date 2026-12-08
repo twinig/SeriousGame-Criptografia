@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://bt30xdigb4ldf"]
+
+[ext_resource type="Script" uid="uid://ceybwf7qs4r37" path="res://scripts/bloco_notas.gd" id="1_a1e7f"]
+
+[node name="BlocoNotas" type="TextEdit" unique_id=1995743025]
+custom_minimum_size = Vector2(360, 220)
+offset_right = 8.0
+offset_bottom = 8.0
+placeholder_text = "Anotações..."
+wrap_mode = 1
+script = ExtResource("1_a1e7f")

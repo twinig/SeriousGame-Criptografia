@@ -1,0 +1,101 @@
+[gd_scene format=3 uid="uid://doumg32c5yee7"]
+
+[ext_resource type="Theme" uid="uid://eldp88adx6w0" path="res://assets/win95.tres" id="1_e0kop"]
+[ext_resource type="PackedScene" uid="uid://pkibk6mq23tp" path="res://cenas/icone.tscn" id="1_jlqjh"]
+[ext_resource type="Script" uid="uid://dhqb8ha3pueci" path="res://scripts/icone.gd" id="2_7h56w"]
+[ext_resource type="Texture2D" uid="uid://bdd76y566mq0e" path="res://assets/chess.bmp" id="2_e0kop"]
+[ext_resource type="PackedScene" uid="uid://br80vpgsory7g" path="res://cenas/cifrador.tscn" id="3_b3anw"]
+[ext_resource type="Texture2D" uid="uid://6fuxx3gqgkb5" path="res://assets/cifrador.png" id="6_etn2e"]
+[ext_resource type="PackedScene" uid="uid://bt30xdigb4ldf" path="res://cenas/bloco_notas.tscn" id="7_6htpv"]
+[ext_resource type="Texture2D" uid="uid://btunc0356a031" path="res://assets/iniciar.png" id="7_7x0rv"]
+[ext_resource type="Texture2D" uid="uid://d264byri8scc2" path="res://assets/notepad.png" id="7_hf8s8"]
+[ext_resource type="PackedScene" uid="uid://oonuxgcu8m0l" path="res://cenas/navegador_web.tscn" id="9_4y3de"]
+[ext_resource type="Texture2D" uid="uid://4q73a67erfs1" path="res://assets/navegador.png" id="10_5r0n6"]
+[ext_resource type="PackedScene" uid="uid://c46w8fy3vgqrb" path="res://cenas/leia_me.tscn" id="11_ixg1r"]
+[ext_resource type="Texture2D" uid="uid://d3wnm0fqoejct" path="res://assets/readme.png" id="12_kbnhp"]
+
+[node name="Control" type="Control" unique_id=794307531]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_e0kop")
+
+[node name="Fundo" type="TextureRect" parent="." unique_id=403188484]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("2_e0kop")
+expand_mode = 1
+
+[node name="Icones" type="VBoxContainer" parent="." unique_id=287677750]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 16.0
+offset_right = 107.0
+offset_bottom = 91.0
+theme_override_constants/separation = 20
+
+[node name="Icone" parent="Icones" unique_id=324689918 instance=ExtResource("1_jlqjh")]
+layout_mode = 2
+script = ExtResource("2_7h56w")
+nome = "Cifrador"
+app_cena = ExtResource("3_b3anw")
+imagem = ExtResource("6_etn2e")
+
+[node name="Notas" parent="Icones" unique_id=630252867 instance=ExtResource("1_jlqjh")]
+layout_mode = 2
+script = ExtResource("2_7h56w")
+nome = "Bloco de Notas"
+app_cena = ExtResource("7_6htpv")
+imagem = ExtResource("7_hf8s8")
+
+[node name="Web" parent="Icones" unique_id=123349757 instance=ExtResource("1_jlqjh")]
+layout_mode = 2
+script = ExtResource("2_7h56w")
+nome = "Navegador"
+app_cena = ExtResource("9_4y3de")
+imagem = ExtResource("10_5r0n6")
+
+[node name="LEIAME" parent="Icones" unique_id=966925602 instance=ExtResource("1_jlqjh")]
+layout_mode = 2
+script = ExtResource("2_7h56w")
+nome = "README.txt"
+app_cena = ExtResource("11_ixg1r")
+imagem = ExtResource("12_kbnhp")
+
+[node name="Janelas" type="Control" parent="." unique_id=126968237]
+custom_minimum_size = Vector2(380, 260)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="BarraTarefas" type="Panel" parent="." unique_id=379767229]
+custom_minimum_size = Vector2(24, 36)
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="Iniciar" type="Button" parent="BarraTarefas" unique_id=1795019658]
+custom_minimum_size = Vector2(80, 20)
+layout_mode = 0
+offset_right = 8.0
+offset_bottom = 8.0
+theme_override_constants/icon_max_width = 16
+text = "Iniciar"
+icon = ExtResource("7_7x0rv")

@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://pkibk6mq23tp"]
+
+[ext_resource type="Texture2D" uid="uid://db5xei08rg785" path="res://icon.svg" id="1_dejix"]
+
+[node name="Icone" type="VBoxContainer" unique_id=324689918]
+custom_minimum_size = Vector2(80, 0)
+offset_right = 40.0
+offset_bottom = 40.0
+mouse_filter = 0
+
+[node name="Imagem" type="TextureRect" parent="." unique_id=695877661]
+custom_minimum_size = Vector2(48, 48)
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("1_dejix")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Rotulo" type="Label" parent="." unique_id=1834079331]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 3
+text = "PROGRAMA"
+horizontal_alignment = 1

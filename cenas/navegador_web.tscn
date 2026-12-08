@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://oonuxgcu8m0l"]
+
+[ext_resource type="Script" uid="uid://dkwojdyyup6sf" path="res://navegador_web.gd" id="1_8fhjc"]
+
+[node name="NavegadorWeb" type="VBoxContainer" unique_id=731410551]
+custom_minimum_size = Vector2(480, 320)
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_8fhjc")
+
+[node name="Barra" type="HBoxContainer" parent="." unique_id=1000854110]
+layout_mode = 2
+
+[node name="BotaoVoltar" type="Button" parent="Barra" unique_id=737427285]
+layout_mode = 2
+text = "<"
+
+[node name="Rotulo" type="Label" parent="Barra" unique_id=1021660479]
+layout_mode = 2
+text = "Endereço:"
+
+[node name="Endereco" type="LineEdit" parent="Barra" unique_id=620079552]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="BotaoIr" type="Button" parent="Barra" unique_id=1527819005]
+layout_mode = 2
+text = "Ir"
+
+[node name="Pagina" type="RichTextLabel" parent="." unique_id=999381270]
+custom_minimum_size = Vector2(0, 200)
+layout_mode = 2
+size_flags_vertical = 3
+bbcode_enabled = true
+vertical_alignment = 3
+
+[node name="PanelContainer" type="PanelContainer" parent="." unique_id=1680538846]
+layout_mode = 2
+
+[node name="Status" type="Label" parent="PanelContainer" unique_id=710278552]
+layout_mode = 2
