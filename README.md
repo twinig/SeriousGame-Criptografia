@@ -24,3 +24,4 @@ O jogo não é um quiz. O jogador precisa usar ativamente as ferramentas para av
 
 ## 👥 Integrantes da Equipe
 * Lucas Okiyama (twinig)
+* João Gabriel (joao-g)
